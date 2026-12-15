@@ -3,7 +3,7 @@
 
 package:
   name: r-aws.signature
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7df95b77cd51f9bc37181ff6c76e02d371e88be51971c2d5a47b2f99293c2cad
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
